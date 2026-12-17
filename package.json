@@ -1,0 +1,13 @@
+{
+  "name": "copilot-cli-calculator",
+  "version": "1.0.0",
+  "description": "A Node.js CLI calculator",
+  "main": "src/calculator.js",
+  "bin": {
+    "calculator": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
